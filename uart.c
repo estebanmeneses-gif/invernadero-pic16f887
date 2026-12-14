@@ -1,7 +1,7 @@
 /**
  * @file    uart.c
  * @brief   EUSART en RC6 (TX) y RC7 (RX).
- * @author  (poner los nombres del grupo)
+ * @author  Esteban Camilo Meneses, Juan Esteban Burbano, Carlos Alberto Iter Garcés
  * @version 3.3
  * @date    2026-12-10
  *

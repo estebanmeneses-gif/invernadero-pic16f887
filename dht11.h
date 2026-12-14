@@ -1,7 +1,7 @@
 /**
  * @file    dht11.h
  * @brief   Sensor de temperatura y humedad DHT11 (un solo cable, en RA0).
- * @author  (poner los nombres del grupo)
+ * @author  Esteban Camilo Meneses, Juan Esteban Burbano, Carlos Alberto Iter Garcés
  * @version 3.3
  * @date    2026-12-10
  */

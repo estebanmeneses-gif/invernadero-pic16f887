@@ -1,7 +1,7 @@
 /**
  * @file    servo.h
  * @brief   Servo de la ventana con el CCP2 en modo comparación y el Timer1.
- * @author  (poner los nombres del grupo)
+ * @author  Esteban Camilo Meneses, Juan Esteban Burbano, Carlos Alberto Iter Garcés
  * @version 3.3
  * @date    2026-12-10
  *

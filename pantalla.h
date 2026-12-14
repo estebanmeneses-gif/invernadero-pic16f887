@@ -1,7 +1,7 @@
 /**
  * @file    pantalla.h
  * @brief   Lo que se muestra en la LCD: la pantalla normal y los avisos cortos.
- * @author  (poner los nombres del grupo)
+ * @author  Esteban Camilo Meneses, Juan Esteban Burbano, Carlos Alberto Iter Garcés
  * @version 3.3
  * @date    2026-12-10
  */

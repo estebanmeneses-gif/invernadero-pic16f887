@@ -1,7 +1,7 @@
 /**
  * @file    lcd.h
  * @brief   Manejo de la LCD 16x2 (controlador HD44780) en modo de 4 bits por PORTD.
- * @author  (poner los nombres del grupo)
+ * @author  Esteban Camilo Meneses, Juan Esteban Burbano, Carlos Alberto Iter Garcés
  * @version 3.3
  * @date    2026-12-10
  */

@@ -1,7 +1,7 @@
 /**
  * @file    servo.c
  * @brief   Arranque del servo (CCP2 en RC1, Timer1 contando libre cada 0,5 µs).
- * @author  (poner los nombres del grupo)
+ * @author  Esteban Camilo Meneses, Juan Esteban Burbano, Carlos Alberto Iter Garcés
  * @version 3.3
  * @date    2026-12-10
  */

@@ -2,6 +2,8 @@
 
 Laboratorio final de Microcontroladores. Es un invernadero a escala que mide temperatura, humedad del aire, luz, humedad del suelo y nivel de agua, y con eso maneja un ventilador, una ventana con servo, un LED y una bomba de riego. Se puede vigilar y manejar desde el celular por Bluetooth.
 
+**Integrantes:** Esteban Camilo Meneses, Juan Esteban Burbano y Carlos Alberto Iter Garcés.
+
 Versión del firmware: **3.3** (el historial completo está en `docs/historial.dox` y en la documentación Doxygen).
 
 ## Hardware

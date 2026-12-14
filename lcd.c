@@ -1,7 +1,7 @@
 /**
  * @file    lcd.c
  * @brief   Driver de la LCD 16x2 (HD44780, 4 bits).
- * @author  (poner los nombres del grupo)
+ * @author  Esteban Camilo Meneses, Juan Esteban Burbano, Carlos Alberto Iter Garcés
  * @version 3.3
  * @date    2026-12-10
  *

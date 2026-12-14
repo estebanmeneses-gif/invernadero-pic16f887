@@ -1,7 +1,7 @@
 /**
  * @file    bluetooth.h
  * @brief   Comandos que se mandan desde el celular por el HC-06 (9600 baudios, 8N1).
- * @author  (poner los nombres del grupo)
+ * @author  Esteban Camilo Meneses, Juan Esteban Burbano, Carlos Alberto Iter Garcés
  * @version 3.3
  * @date    2026-12-10
  *

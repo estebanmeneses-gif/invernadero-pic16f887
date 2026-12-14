@@ -1,7 +1,7 @@
 /**
  * @file    uart.h
  * @brief   EUSART a 9600 baudios (8N1) para hablar con el HC-06.
- * @author  (poner los nombres del grupo)
+ * @author  Esteban Camilo Meneses, Juan Esteban Burbano, Carlos Alberto Iter Garcés
  * @version 3.3
  * @date    2026-12-10
  *

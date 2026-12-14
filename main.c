@@ -1,7 +1,7 @@
 /**
  * @file    main.c
  * @brief   Arranque del sistema y el lazo principal del invernadero.
- * @author  (poner los nombres del grupo)
+ * @author  Esteban Camilo Meneses, Juan Esteban Burbano, Carlos Alberto Iter Garcés
  * @version 3.3
  * @date    2026-12-10
  *

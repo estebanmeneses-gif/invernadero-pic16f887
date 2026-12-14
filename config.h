@@ -2,7 +2,7 @@
  * @file    config.h
  * @brief   Aquí está todo lo que uno quisiera cambiar sin meterse al resto
  *          del código: el reloj, qué va en cada pin y los umbrales.
- * @author  (poner los nombres del grupo)
+ * @author  Esteban Camilo Meneses, Juan Esteban Burbano, Carlos Alberto Iter Garcés
  * @version 3.3
  * @date    2026-12-10
  *

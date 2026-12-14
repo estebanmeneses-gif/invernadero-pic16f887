@@ -1,7 +1,7 @@
 /**
  * @file    tiempo.h
  * @brief   Reloj del sistema: un tick de 1 ms con el Timer0 y dos banderas.
- * @author  (poner los nombres del grupo)
+ * @author  Esteban Camilo Meneses, Juan Esteban Burbano, Carlos Alberto Iter Garcés
  * @version 3.3
  * @date    2026-12-10
  *
