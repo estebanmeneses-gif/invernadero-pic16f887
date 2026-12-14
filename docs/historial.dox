@@ -1,0 +1,22 @@
+/**
+@page historial Historial de versiones
+
+Aquí vamos anotando cada cambio del firmware. El número de la versión
+actual también está en `PROJECT_NUMBER` del Doxyfile y en el `@version`
+de cada archivo.
+
+| Versión | Fecha      | Qué cambió |
+|---------|------------|------------|
+| 0       | —          | Proyecto original en Arduino (invernadero.ino). |
+| 1.0     | 2026-11-13 | Primera versión en el PIC16F887, todo en un solo archivo: LM35 y LDR con amplificación, teclado 4x4, HC-05 y puntos de referencia guardados en la EEPROM. |
+| 1.1     | 2026-11-13 | El compilador avisó que la pila podía llegar a 9 niveles (el PIC solo tiene 8). Se aplanaron las llamadas y se quitaron las multiplicaciones y divisiones de la interrupción. |
+| 2.0     | 2026-11-13 | El código se partió en módulos .c / .h. |
+| 3.0     | 2026-12-07 | Cambio a los módulos que de verdad teníamos: DHT11, LDR en divisor, HC-06, HW-080, sensor de nivel de agua y LED verde. Se quitaron el teclado, el menú y la EEPROM. Comandos por palabra (MANUAL, AUTOMATICO, DATOS, LED, VENTILADOR, VENTANA, REGAR) y riego medido con el Timer0. |
+| 3.1     | 2026-12-07 | Se borró la función b_temp, que ya no se usaba. |
+| 3.2     | 2026-12-07 | En el simulador el ventilador arrancaba prendido. Era el problema de lectura-modificación-escritura en PORTC; se arregló escribiendo PORTC = 0x09 completo antes de poner los pines como salida. |
+| 3.3     | 2026-12-10 | Pausa antes de contestar por Bluetooth (BT_RETARDO_MS), para que el celular alcance a recibir. Empezó en 100 ms y en las pruebas la subimos a 300 ms. También se quitó la lista de comandos que se mandaba al arrancar. |
+
+@section pendiente Lo que quedó pendiente
+
+- El teclado para cambiar los puntos de referencia: por ahora son fijos en config.h.
+*/

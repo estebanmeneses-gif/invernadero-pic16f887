@@ -1,0 +1,52 @@
+/**
+@mainpage Invernadero automatizado con PIC16F887
+
+@section intro Qué es
+
+Un invernadero a escala que cuida solo una planta. El proyecto arrancó en
+Arduino ("invernadero.ino") y lo pasamos al PIC16F887, programado en C con
+MPLAB X y el compilador XC8 v3.10.
+
+- **Sensores:** DHT11 (temperatura y humedad del aire), fotorresistencia en
+  divisor, HW-080 (humedad del suelo) y sensor de nivel de agua.
+- **Actuadores:** ventilador y bomba con relé, servo SG90 para la ventana y
+  LED verde por PWM.
+- **Interfaz:** LCD 16x2 y Bluetooth HC-06 a 9600 baudios (8N1).
+
+Arranca en modo automático. Desde el celular se puede pasar a manual y
+manejar cada cosa por aparte (ver bluetooth.h).
+
+@section pines Pines
+
+| Pin       | Conexión                        | Pin       | Conexión                    |
+|-----------|---------------------------------|-----------|-----------------------------|
+| RA0       | DHT11                           | RC0       | Relé del ventilador         |
+| RA1/AN1   | Fotorresistencia (divisor)      | RC1/CCP2  | Servo de la ventana         |
+| RA2/AN2   | HW-080                          | RC2/CCP1  | LED verde (PWM)             |
+| RA3/AN3   | Sensor de nivel de agua         | RC3       | Relé de la bomba            |
+| RA4       | Alimentación del sensor de agua | RC6/TX    | RXD del HC-06 (con divisor) |
+| RD0, RD1  | RS y E de la LCD                | RC7/RX    | TXD del HC-06               |
+| RD4..RD7  | D4..D7 de la LCD                |           |                             |
+
+@section modulos Cómo está repartido el código
+
+| Archivo                       | Para qué                                   |
+|-------------------------------|--------------------------------------------|
+| config.h, config_bits.c       | Pines, umbrales y bits de configuración    |
+| main.c                        | Arranque y lazo principal                  |
+| interrupciones.c              | La interrupción (CCP2, Timer0, RX)         |
+| tiempo.c / .h                 | Tick de 1 ms y banderas                    |
+| adc.c / .h                    | Conversor A/D con promedio                 |
+| dht11.c / .h                  | Protocolo del DHT11                        |
+| sensores.c / .h               | Lectura y escalado de sensores             |
+| pwm.c / .h                    | PWM del LED                                |
+| servo.c / .h                  | Servo con CCP2                             |
+| uart.c / .h                   | EUSART con buffer circular                 |
+| actuadores.c / .h             | Relés, LED, ventana y riego                |
+| control.c / .h                | Reglas del modo automático                 |
+| bluetooth.c / .h              | Comandos por Bluetooth                     |
+| lcd.c / .h, pantalla.c / .h   | Driver de la LCD y lo que se muestra       |
+| texto.c / .h                  | Armar texto sin printf                     |
+
+El historial de cambios está en @ref historial.
+*/

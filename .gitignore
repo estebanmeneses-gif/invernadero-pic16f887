@@ -1,0 +1,19 @@
+# Archivos que genera MPLAB X / XC8
+build/
+dist/
+debug/
+nbproject/private/
+*.o
+*.p1
+*.d
+*.pre
+*.cof
+*.elf
+*.map
+*.sym
+*.lst
+*.obj
+
+# Documentación generada por Doxygen
+html/
+latex/
